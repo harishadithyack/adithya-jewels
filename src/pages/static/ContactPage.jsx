@@ -1,6 +1,6 @@
 import { useForm } from 'react-hook-form';
 import { MapPin, Phone, Mail, Clock, MessageCircle } from 'lucide-react';
-import { getGeneralWhatsAppURL, WHATSAPP_NUMBER } from '../../utils/products';
+import { getGeneralWhatsAppURL } from '../../utils/products';
 import toast from 'react-hot-toast';
 
 export default function ContactPage() {

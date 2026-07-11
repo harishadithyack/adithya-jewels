@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useForm } from 'react-hook-form';
-import { User, Package, Heart, MapPin, LogOut, Eye, EyeOff } from 'lucide-react';
+import { Package, Heart, MapPin, LogOut, Eye, EyeOff } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useAuthStore, useWishlistStore, useOrderStore } from '../../context/store';
 import { formatINR } from '../../utils/products';

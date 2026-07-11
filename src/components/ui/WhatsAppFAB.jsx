@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, MessageCircle } from 'lucide-react';
-import { getGeneralWhatsAppURL, WHATSAPP_NUMBER } from '../../utils/products';
+import { X } from 'lucide-react';
+import { WHATSAPP_NUMBER } from '../../utils/products';
 
 export default function WhatsAppFAB() {
   const [open, setOpen] = useState(false);

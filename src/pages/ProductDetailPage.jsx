@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Heart, ShoppingBag, Shield, Truck, Award, RefreshCw, Star, ChevronDown, ZoomIn, MessageCircle, Share2 } from 'lucide-react';
+import { Heart, ShoppingBag, Shield, Truck, Award, RefreshCw, Star, ChevronDown, ZoomIn, Share2 } from 'lucide-react';
 import { useCartStore, useWishlistStore } from '../context/store';
 import { products, formatINR, getProductWhatsAppURL } from '../utils/products';
 import ProductCard from '../components/product/ProductCard';

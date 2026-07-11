@@ -3,7 +3,7 @@ import { useSearchParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { SlidersHorizontal, Grid3X3, List, X, ChevronDown, MessageCircle } from 'lucide-react';
 import ProductCard from '../components/product/ProductCard';
-import { ProductGridSkeleton } from '../components/ui/Skeleton';
+
 import { products, metals, gemstones, formatINR, getProductWhatsAppURL } from '../utils/products';
 
 const ITEMS_PER_PAGE = 8;

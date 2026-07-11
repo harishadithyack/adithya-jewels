@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronRight, Lock, MessageCircle, CheckCircle, Banknote, CreditCard, Smartphone } from 'lucide-react';
+import { ChevronRight, Lock, CheckCircle, Banknote, CreditCard, Smartphone } from 'lucide-react';
 import { useCartStore, useOrderStore } from '../../context/store';
 import { formatINR, getOrderWhatsAppURL } from '../../utils/products';
 import RazorpayCheckoutButton from '../../components/ui/RazorpayCheckoutButton';

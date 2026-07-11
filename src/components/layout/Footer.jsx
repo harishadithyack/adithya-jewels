@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin, Phone, Mail } from 'lucide-react';
-import { WHATSAPP_NUMBER, getGeneralWhatsAppURL } from '../../utils/products';
+import { ArrowRight, Phone, Mail } from 'lucide-react';
+import { getGeneralWhatsAppURL } from '../../utils/products';
 
 // Social SVG icons (lucide-react v1 doesn't include brand icons)
 const InstagramIcon = () => (

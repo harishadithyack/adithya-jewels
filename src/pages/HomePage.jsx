@@ -328,7 +328,7 @@ function GalleryStrip() {
           >
             <img
               src={src}
-              alt={`Gallery image ${i + 1}`}
+              alt={`Gallery ${i + 1}`}
               loading="lazy"
               className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
             />

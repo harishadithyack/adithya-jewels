@@ -9,7 +9,7 @@ import toast from 'react-hot-toast';
 export default function CartDrawer() {
   const {
     items, isOpen, closeCart, removeItem, updateQuantity,
-    getSubtotal, getTotal, discount, promoCode, applyPromo, clearCart,
+    getSubtotal, getTotal, discount, promoCode, applyPromo,
   } = useCartStore();
 
   const subtotal = getSubtotal();
